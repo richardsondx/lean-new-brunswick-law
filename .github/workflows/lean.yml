@@ -1,0 +1,25 @@
+name: lean
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          build-args: NewBrunswickLaw
+      - name: Reject prohibited proof escapes
+        run: |
+          if grep -R -n -E '\bsorry\b|native_decide' --include='*.lean' .; then
+            echo "Prohibited proof escape found" >&2
+            exit 1
+          fi
