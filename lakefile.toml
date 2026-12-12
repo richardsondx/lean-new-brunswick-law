@@ -1,0 +1,6 @@
+name = "lean-new-brunswick-law"
+version = "0.1.0"
+defaultTargets = ["NbLaw"]
+
+[[lean_lib]]
+name = "NbLaw"

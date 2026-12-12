@@ -1,0 +1,8 @@
+.lake/
+src-data/docs/
+src-data/cache.json
+src-data/citations.json
+src-data/catalogue.json
+src-data/manifest.json
+__pycache__/
+*.log

@@ -23,4 +23,4 @@ The run is complete only when the generated results and counts are committed, ev
 - Claim: https://github.com/richardsondx/lean-canadian-law/issues/246
 - Public repository created: https://github.com/richardsondx/lean-new-brunswick-law
 - Source licence gate: passed; see `LICENSE-NOTE.md`.
-- Current state: starter repository prepared locally; first SSH push is blocked because GitHub rejects the available SSH keys.
+- Current state: the starter repository was pushed on 2026-12-11 (commit aaddea5). The full build run started 2026-12-12 under Richardson's order of that date, with branding matching the other provincial repos.

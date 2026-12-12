@@ -1,0 +1,38 @@
+{
+ "seed": 20261222,
+ "judged": 200,
+ "truePositives": 193,
+ "precision": 0.965,
+ "byStratum": {
+  "en-defref": {
+   "true": 11,
+   "n": 11,
+   "precision": 1.0
+  },
+  "en-external": {
+   "true": 39,
+   "n": 40,
+   "precision": 0.975
+  },
+  "en-internal": {
+   "true": 39,
+   "n": 40,
+   "precision": 0.975
+  },
+  "fr-defref": {
+   "true": 29,
+   "n": 29,
+   "precision": 1.0
+  },
+  "fr-external": {
+   "true": 38,
+   "n": 40,
+   "precision": 0.95
+  },
+  "fr-internal": {
+   "true": 37,
+   "n": 40,
+   "precision": 0.925
+  }
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "chapter": "2013-38",
+ "kind": "regs",
+ "title_en": "List of Species at Risk",
+ "en": {
+  "sections": [
+   {
+    "ctx": "body",
+    "label": "1",
+    "subs": [],
+    "defs": []
+   },
+   {
+    "ctx": "body",
+    "label": "2",
+    "subs": [],
+    "defs": []
+   },
+   {
+    "ctx": "body",
+    "label": "3",
+    "subs": [],
+    "defs": []
+   }
+  ]
+ },
+ "fr": {
+  "sections": [
+   {
+    "ctx": "body",
+    "label": "1",
+    "subs": [],
+    "defs": []
+   },
+   {
+    "ctx": "body",
+    "label": "2",
+    "subs": [],
+    "defs": []
+   },
+   {
+    "ctx": "body",
+    "label": "3",
+    "subs": [],
+    "defs": []
+   }
+  ]
+ },
+ "refsScope": "Complete for all sections (1 to 3) in both languages. Section 2 refers twice to Schedule A in one sentence; one entry is listed. The preamble reference to section 18 of the Species at Risk Act is external and is not listed.",
+ "internalRefs": [
+  {
+   "site": "2",
+   "target": "Schedule A",
+   "resolves": true,
+   "lang": "en"
+  },
+  {
+   "site": "2",
+   "target": "annexe A",
+   "resolves": true,
+   "lang": "fr"
+  }
+ ],
+ "notes": [
+  "sections (div id se:<label>)",
+  "section headings (se:<label>-sh)",
+  "historical note (div.body.historicalnote, 1 in each language, listing amending regulations)",
+  "schedule (div id sc-nb:1, headed SCHEDULE A / ANNEXE A)",
+  "schedule table: the whole of Schedule A is one <table> with no se: ids, 154 <tr> rows in English and 152 <tr> rows in French as counted in the raw HTML",
+  "a second <table> in the page header lists the enabling Act and is not operative content"
+ ]
+}

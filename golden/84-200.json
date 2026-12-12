@@ -1,0 +1,46 @@
+{
+ "chapter": "84-200",
+ "kind": "regs",
+ "title_en": "Fees for Services Provided under the Liquor Control Act",
+ "en": {
+  "sections": [
+   {
+    "ctx": "body",
+    "label": "1",
+    "subs": [],
+    "defs": []
+   },
+   {
+    "ctx": "body",
+    "label": "2",
+    "subs": [],
+    "defs": []
+   }
+  ]
+ },
+ "fr": {
+  "sections": [
+   {
+    "ctx": "body",
+    "label": "1",
+    "subs": [],
+    "defs": []
+   },
+   {
+    "ctx": "body",
+    "label": "2",
+    "subs": [],
+    "defs": []
+   }
+  ]
+ },
+ "refsScope": "Complete for all sections (1 and 2) in both languages. No internal cross-reference exists in either section. The preamble reference to section 56 of the Financial Administration Act is external and is not listed.",
+ "internalRefs": [],
+ "notes": [
+  "sections (div id se:<label>), with no -sh heading divs in this regulation",
+  "no subsections, no paragraphs, no definitions",
+  "no historical notes (div.body.historicalnote absent)",
+  "no schedule",
+  "one <table> in the page header lists the enabling Act; the fee itself (one hundred dollars / cent dollars) is in the prose of section 2, not in a table"
+ ]
+}

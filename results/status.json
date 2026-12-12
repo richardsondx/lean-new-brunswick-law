@@ -1,0 +1,17 @@
+{
+  "jurisdiction": "new-brunswick",
+  "repo": "lean-new-brunswick-law",
+  "claim_issue": {
+    "repo": "richardsondx/lean-canadian-law",
+    "number": 246
+  },
+  "build_state": "complete",
+  "lean_version": "4.23.0",
+  "lake_version": "5.0.0",
+  "counts_file": "results/counts.json",
+  "shards": 37,
+  "build_result": "37 PASS, 0 FAIL",
+  "verifier_verdict": "FAIL",
+  "judge_verdict": "COMPLETE WITH NOTES",
+  "updated_at": "2026-12-12T20:15:22Z"
+}

@@ -1,0 +1,43 @@
+⚠ [2/5] Replayed NbLaw.Basic
+warning: NbLaw/Basic.lean:120:7: `List.get?` has been deprecated: Use `a[i]?` instead.
+warning: NbLaw/Basic.lean:133:7: `List.get?` has been deprecated: Use `a[i]?` instead.
+warning: NbLaw/Basic.lean:143:7: `List.get?` has been deprecated: Use `a[i]?` instead.
+Build completed successfully (5 jobs).
+PASS Gen/en-acts-01.lean
+PASS Gen/en-acts-02.lean
+PASS Gen/en-acts-03.lean
+PASS Gen/en-acts-04.lean
+PASS Gen/en-acts-05.lean
+PASS Gen/en-acts-06.lean
+PASS Gen/en-acts-07.lean
+PASS Gen/en-acts-08.lean
+PASS Gen/en-acts-09.lean
+PASS Gen/en-acts-10.lean
+PASS Gen/en-regs-01.lean
+PASS Gen/en-regs-02.lean
+PASS Gen/en-regs-03.lean
+PASS Gen/en-regs-04.lean
+PASS Gen/en-regs-05.lean
+PASS Gen/en-regs-06.lean
+PASS Gen/en-regs-07.lean
+PASS Gen/en-regs-08.lean
+PASS Gen/fr-acts-01.lean
+PASS Gen/fr-acts-02.lean
+PASS Gen/fr-acts-03.lean
+PASS Gen/fr-acts-04.lean
+PASS Gen/fr-acts-05.lean
+PASS Gen/fr-acts-06.lean
+PASS Gen/fr-acts-07.lean
+PASS Gen/fr-acts-08.lean
+PASS Gen/fr-acts-09.lean
+PASS Gen/fr-acts-10.lean
+PASS Gen/fr-acts-11.lean
+PASS Gen/fr-regs-01.lean
+PASS Gen/fr-regs-02.lean
+PASS Gen/fr-regs-03.lean
+PASS Gen/fr-regs-04.lean
+PASS Gen/fr-regs-05.lean
+PASS Gen/fr-regs-06.lean
+PASS Gen/fr-regs-07.lean
+PASS Gen/fr-regs-08.lean
+BUILD-ALL DONE

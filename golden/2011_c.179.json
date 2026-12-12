@@ -1,0 +1,107 @@
+{
+ "chapter": "2011, c.179",
+ "kind": "acts",
+ "title_en": "International Wills Act",
+ "en": {
+  "sections": [
+   {
+    "ctx": "body",
+    "label": "1",
+    "subs": [],
+    "defs": [
+     "Convention",
+     "international will"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "2",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)",
+     "ss:(3)",
+     "ss:(4)"
+    ],
+    "defs": []
+   }
+  ]
+ },
+ "fr": {
+  "sections": [
+   {
+    "ctx": "body",
+    "label": "1",
+    "subs": [],
+    "defs": [
+     "Convention",
+     "testament international"
+    ]
+   },
+   {
+    "ctx": "body",
+    "label": "2",
+    "subs": [
+     "ss:(1)",
+     "ss:(2)",
+     "ss:(3)",
+     "ss:(4)"
+    ],
+    "defs": []
+   }
+  ]
+ },
+ "refsScope": "Complete for both body sections (1 and 2) in both languages, plus the two cross-references inside Schedule A that point within the schedule (Convention Article IV to Annex Article 10, and Annex Article 1 to Annex Articles 2 to 5). No numbered section-to-section reference exists in the body.",
+ "internalRefs": [
+  {
+   "site": "1",
+   "target": "Schedule A",
+   "resolves": true,
+   "lang": "en"
+  },
+  {
+   "site": "1",
+   "target": "annexe A",
+   "resolves": true,
+   "lang": "fr"
+  },
+  {
+   "site": "1",
+   "target": "Annex to the Convention (in Schedule A)",
+   "resolves": true,
+   "lang": "en"
+  },
+  {
+   "site": "1",
+   "target": "annexe de la Convention (à l'annexe A)",
+   "resolves": true,
+   "lang": "fr"
+  },
+  {
+   "site": "sch1, Convention Article IV",
+   "target": "Article 10 of the Annex",
+   "resolves": true,
+   "lang": "en"
+  },
+  {
+   "site": "sch1, Annex Article 1",
+   "target": "Articles 2 to 5 of the Annex (ranged)",
+   "resolves": true,
+   "lang": "en"
+  },
+  {
+   "site": "sch1, Annexe article 1",
+   "target": "articles 2 à 5 de l'Annexe (ranged)",
+   "resolves": true,
+   "lang": "fr"
+  }
+ ],
+ "notes": [
+  "sections (div id se:<label>)",
+  "section headings (se:<label>-sh)",
+  "subsections (se:2-ss:1 to se:2-ss:4)",
+  "definitions (se:1-df:<slug>) in section 1",
+  "historical notes (div.body.historicalnote, 3 in the English file)",
+  "schedule (div id sc-nb:1, headed SCHEDULE A / ANNEXE A) with no se: ids inside it: the Convention (Articles I to XVI, roman numerals) and its Annex, the Uniform Law (Articles 1 to 15), are plain text, so schedule provisions do not appear in the sections list",
+  "one <table> inside the schedule Annex, the certificate form under Article 10 of the Annex"
+ ]
+}
