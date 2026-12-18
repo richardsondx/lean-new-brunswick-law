@@ -1,0 +1,18 @@
+[
+  {
+    "id": "nb-2011-c-179",
+    "slug": "new-brunswick",
+    "repo": "lean-new-brunswick-law",
+    "code": "179",
+    "title": "International Wills Act · s. 1",
+    "anchor": "body:1",
+    "languages": [
+      "en",
+      "fr"
+    ],
+    "file": "golden/2011_c.179.json",
+    "sha256": "28a8c827e9c1e9c206a35da19423f95eafaa138b64c68d54a07fb6e36737398b",
+    "revision": "daece1a4febfd9f70206113a8d5201479e14ffed",
+    "review": "Pair by kind, chapter and section. Record divergent readings before a joint proof."
+  }
+]
