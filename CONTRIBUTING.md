@@ -24,3 +24,11 @@ Ground rules:
 Issues: use the templates under `.github/ISSUE_TEMPLATE/`. A fault
 report is most useful with the instrument, the language, the section,
 and the sentence the reference sits in.
+
+## Local contribution pilot
+
+Run `python3 tools/check_blocks.py` from the root. See [the block registry](docs/rules-blocks.json). Pair by kind, chapter and section. Record divergent readings before a joint proof.
+
+Text identifies a scoped source. Structural fixtures alone cannot authorize Rules. Use a single central lease per block and layer. Only Ontario ESA 20(2) has a local submission adapter. Other blocks await source review. Do not open public claims for this pilot.
+
+Rules needs typed conditions, exceptions and positive and negative cases. Logic must prove equivalence to the accepted rule. Meaning needs an independent reading of each official version and a divergence report. Never award bilingual credit for translation. Check contradiction, applicability, functionality and coherence before accepting. Keep generated files untouched.
