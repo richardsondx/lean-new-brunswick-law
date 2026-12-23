@@ -16,7 +16,7 @@ Fingerprints normalize the site’s rotating Pd numeric anchor identifiers to Pd
 | 3 | Prescribes Schedule A standards for accessibility and usability of public buildings. |
 | 4 | Applies Code definitions subject to the Act and general regulation. Code references mean Division B unless context requires otherwise. |
 | 5 | Replaces Code section 3.8 standards and gives this regulation priority in a conflict. |
-| 6 | Describes the numbering hierarchy from part through subclause. |
+| 6 | Describes the hierarchy from part through subclause. French uses partie, section, sous-section, article, paragraphe, alinéa and sous-alinéa for the corresponding levels. |
 | 7 | Commences February 1, 2021. |
 
 ## Scope and limitations
