@@ -2,8 +2,10 @@
 
 Block nb-2020-20. Scope follows the registered body sections. Both official language versions were read at the links below.
 
-- [EN official text](https://laws.gnb.ca/en/showfulldoc/cr/2020-20) · SHA-256 38d29dc11280f9486f42504c9ef53947418d7000afdf5de9cafae68f8a5e07c3
-- [FR official text](https://laws.gnb.ca/fr/showfulldoc/cr/2020-20) · SHA-256 5756be253687b95f2b625137642c6c3832e24b12f989be819b62b4e9cba7cc6b
+- [EN official text](https://laws.gnb.ca/en/showfulldoc/cr/2020-20) · Normalized SHA-256 b30d04a66b4977cd7febff5216afcf2cb99e6c3ac6f920d1e9e74fa90459bd78
+- [FR official text](https://laws.gnb.ca/fr/showfulldoc/cr/2020-20) · Normalized SHA-256 51a98fdd1662dc8421ea7ea2d80751f451a814718923327d70b64323ee92cd9d
+
+Fingerprints normalize the site’s rotating Pd numeric anchor identifiers to PdANCHOR before hashing the HTML bytes.
 
 ## Section comparison
 
