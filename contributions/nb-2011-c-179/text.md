@@ -19,3 +19,7 @@ The section labels align in the two versions. The summaries describe the shared 
 The annex or schedule is incorporated or referenced by the body. Its detailed provisions are outside this registered block and require separate review before any claim of complete instrument coverage.
 
 Independent review of this reading remains outstanding.
+
+## Verification record
+
+The normalized official HTML fingerprints and registered section labels were rechecked in both languages. The initial Text report landed in PR #1. This revision is submitted for independent review under the original claim.
