@@ -2,8 +2,10 @@
 
 Block nb-2014-c-126. Scope follows the registered body sections. Both official language versions were read at the links below.
 
-- [EN official text](https://laws.gnb.ca/en/showfulldoc/cs/2014%2C%20c.126) · SHA-256 80e198bdb84b6dfc9d40d33fe538845e81963c4f98cb639b807a6b70a1741f8e
-- [FR official text](https://laws.gnb.ca/fr/showfulldoc/cs/2014%2C%20c.126) · SHA-256 330886496d29d816a3b799735e380ce57872b61d4fb7295c7fa47ad2b246bc17
+- [EN official text](https://laws.gnb.ca/en/showfulldoc/cs/2014%2C%20c.126) · Normalized SHA-256 77e31e11917310e60848b4b60e07948f536b37fdbc913602f518683f3f1425f6
+- [FR official text](https://laws.gnb.ca/fr/showfulldoc/cs/2014%2C%20c.126) · Normalized SHA-256 2db712b546719cb680ad8661a8c8916af498f17430d2b3e483ea3d0f0c0f0c7d
+
+Fingerprints normalize the site’s rotating Pd numeric anchor identifiers to PdANCHOR before hashing the HTML bytes.
 
 ## Section comparison
 
