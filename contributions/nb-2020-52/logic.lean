@@ -27,4 +27,8 @@ theorem served_cannot_be_excluded (s : Subunit) (h : validExclusion s)
   · have := h he
     simp [mayExcludePopulation, served] at this
 
+theorem waterCostCheck_correct (x : CostKind) :
+    waterCostCheck x = true ↔ waterCost x := by
+  simp [waterCostCheck, waterCost, Bool.and_eq_true, Bool.or_eq_true, and_assoc, or_assoc]
+
 end NB202052
