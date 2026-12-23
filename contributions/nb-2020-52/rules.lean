@@ -9,7 +9,10 @@ def maximumPercent (population : Nat) : Nat :=
 def chargePermitted (population costs charge : Nat) : Prop :=
   charge * 100 ≤ costs * maximumPercent population
 
+/-- One allocated cost item. Mixed expenses must be apportioned by the caller.
+The flags describe this item, not the entire water system budget. -/
 structure CostKind where
+  amount : Nat
   purchase : Bool
   supply : Bool
   pumping : Bool
@@ -52,5 +55,14 @@ def includedPopulation (s : Subunit) : Nat := if s.excluded then 0 else s.popula
 def censusPopulation (units : List Subunit) : Nat := (units.map includedPopulation).sum
 def validCharge (units : List Subunit) (costs charge : Nat) : Prop :=
   (∀ s ∈ units, validExclusion s) ∧ chargePermitted (censusPopulation units) costs charge
+
+def waterCostCheck (x : CostKind) : Bool :=
+  (x.purchase || x.supply || x.pumping || x.distribution ||
+   x.propertyTax || x.attributableDebt) &&
+  !x.treatment && !x.wastewater && !x.billing && !x.depreciation &&
+  !x.receivablesAllowance && !x.administration
+
+def waterCostTotal (items : List CostKind) : Nat :=
+  ((items.filter waterCostCheck).map CostKind.amount).sum
 
 end NB202052
