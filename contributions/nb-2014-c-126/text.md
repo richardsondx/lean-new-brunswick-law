@@ -28,3 +28,7 @@ Fingerprints normalize the site’s rotating Pd numeric anchor identifiers to Pd
 The section labels align in the two versions. The summaries describe the shared operative reading. External enactments are referenced as inputs and require their own interpretation.
 
 Independent review of this reading remains outstanding.
+
+## Verification record
+
+The normalized official HTML fingerprints and registered section labels were rechecked in both languages. The initial Text report landed in PR #2. This revision is submitted for independent review under the original claim.
